@@ -1,0 +1,144 @@
+.about-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 15px 60px;
+}
+
+.about-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #999;
+}
+
+.about-breadcrumb a { color: #999; text-decoration: none; }
+.about-breadcrumb a:hover { color: #00B207; }
+.about-breadcrumb .active { color: #00B207; font-weight: 500; }
+
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.about-hero img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 400px;
+}
+
+.about-hero-text h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 16px;
+}
+
+.about-hero-text p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 60px;
+}
+
+.about-stat {
+  text-align: center;
+  padding: 30px 16px;
+  border-radius: 12px;
+  background: #f7f7f7;
+  transition: transform 0.2s;
+}
+
+.about-stat:hover {
+  transform: translateY(-4px);
+}
+
+.about-stat .stat-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.about-stat h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #00B207;
+  margin-bottom: 6px;
+}
+
+.about-stat p {
+  font-size: 14px;
+  color: #808080;
+}
+
+.about-team {
+  margin-bottom: 60px;
+}
+
+.about-team h2 {
+  font-size: 26px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 36px;
+  color: #1a1a2e;
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.team-card {
+  text-align: center;
+  padding: 24px 16px;
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+  transition: box-shadow 0.3s;
+}
+
+.team-card:hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.team-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 14px;
+}
+
+.team-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 4px;
+}
+
+.team-card p {
+  font-size: 13px;
+  color: #808080;
+}
+
+@media (max-width: 868px) {
+  .about-hero { grid-template-columns: 1fr; }
+  .about-stats { grid-template-columns: repeat(2, 1fr); }
+  .about-team-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .about-stats { grid-template-columns: 1fr; }
+  .about-team-grid { grid-template-columns: 1fr; }
+}
